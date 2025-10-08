@@ -1,0 +1,48 @@
+@import 'tailwindcss';
+@plugin 'tailwind-scrollbar';
+@plugin "tailwind-scrollbar-hide";
+
+@theme inline {
+    --breakpoint-xs: 362px;
+    --breakpoint-md: 401px;
+    --font-inter: var(--font-inter);
+    --font-roboto: var(--font-roboto);
+    --font-montserrat: var(--font-montserrat);
+    --font-noto-sans: var(--font-noto-sans);
+    --font-poppins: var(--font-poppins);
+}
+
+html {
+    background-color: #111111;
+}
+
+/* html::-webkit-scrollbar {
+    width: 0;
+} */
+
+@media (width < 980px) {
+    .kandid-logo {
+        display: none;
+    }
+}
+
+.y-text {
+    color: #fff100;
+}
+
+.btn-bg {
+    background-color: #fff100;
+}
+
+@keyframes slide-up {
+    from {
+        transform: translateY(100%);
+    }
+    to {
+        transform: translateY(0);
+    }
+}
+
+.animate-slide-up {
+    animation: slide-up 0.3s ease-out;
+}
